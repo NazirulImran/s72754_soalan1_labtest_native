@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:layout_centerHorizontal="true"
+        android:padding="16dp">
+
+
+        <!-- Input Bill Amount (decimal allowed) -->
+        <EditText
+            android:id="@+id/etBill"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Enter Bill Amount (RM)"
+            android:layout_marginTop="350dp"
+            android:inputType="numberDecimal"
+            android:layout_marginBottom="25dp"/>
+
+        <!-- Tip Percentage Radio Group -->
+        <RadioGroup
+            android:id="@+id/tip"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_gravity="center"
+            android:layout_marginBottom="25dp">
+
+            <!-- Tip 5% -->
+            <RadioButton
+                android:id="@+id/tp5"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="5% Tip"/>
+
+            <!-- Tip 10% -->
+            <RadioButton
+                android:id="@+id/tp10"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="10% tip"/>
+
+            <!-- Tip 15% -->
+            <RadioButton
+                android:id="@+id/tp15"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="15% tip"/>
+
+        </RadioGroup>
+
+        <!--Calculate Button -->
+        <Button
+            android:id="@+id/btnCalculate"
+            android:text="Calculate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+</LinearLayout>
